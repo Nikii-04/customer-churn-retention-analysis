@@ -1,3 +1,113 @@
 customer_churn_1M.csv
 customer_churn_clean_python.csv
 data/*.csv
+
+Project Overview
+Customer Churn & Retention Analysis
+
+This project analyzes customer churn using a dataset containing one million customer records. The objective is to understand the factors influencing customer churn, identify high-risk customer segments, and generate actionable business insights through data analysis.
+
+The project demonstrates a complete data analytics workflow, including data cleaning, exploratory data analysis (EDA), SQL-based business analysis, dashboard creation, and documentation. Multiple tools such as Python, MySQL, and Excel were used to perform data preparation, analysis, visualization, and reporting.
+
+Dataset Description
+
+The project uses a customer churn dataset consisting of approximately 1,000,000 customer records and 37 features describing customer demographics, subscription details, service usage, billing information, customer behavior, and churn status.
+
+Dataset includes information such as:
+Customer ID
+Signup Date
+Age
+Gender
+Annual Income
+Education
+Marital Status
+Number of Dependents
+Contract Type
+Payment Method
+Monthly Charges
+Total Charges
+Number of Services
+Internet Service
+Online Security
+Online Backup
+Device Protection
+Technical Support
+Streaming Services
+Customer Satisfaction
+Number of Complaints
+Service Calls
+Late Payments
+Monthly Internet Usage
+Credit Score
+Churn Status
+
+Additional features such as Age Group, Income Group, Signup Year, Signup Month, and Signup Quarter were created during data preprocessing to support business analysis.
+
+Tools & Technologies Used
+Tool	Purpose
+Python	Data cleaning, preprocessing, exploratory data analysis (EDA), statistical analysis, and visualization
+Pandas	Data manipulation and transformation
+NumPy	Numerical operations
+Matplotlib	Data visualization
+Seaborn	Statistical visualization
+MySQL	SQL queries, KPI analysis, business analysis, subqueries, window functions, and reporting
+Excel	Initial data inspection, data validation, pivot tables, dashboard creation, and KPI reporting
+Git	Version control
+GitHub	Project hosting and portfolio
+Project Workflow
+Customer Churn Dataset (CSV)
+            │
+            ▼
+Data Loading (Python)
+            │
+            ▼
+Data Cleaning
+• Handle missing values
+• Remove duplicates
+• Correct data types
+• Validate business rules
+• Feature engineering
+            │
+            ▼
+Exploratory Data Analysis (EDA)
+• Univariate Analysis
+• Bivariate Analysis
+• Correlation Analysis
+• Distribution Analysis
+• Customer Segmentation
+            │
+            ▼
+Statistical Analysis
+• Summary Statistics
+• Central Tendency
+• Dispersion
+• Correlation
+            │
+            ▼
+MySQL Analysis
+• Basic KPIs
+• Business Analysis
+• Intermediate SQL
+• Subqueries
+• CASE Statements
+• Window Functions
+            │
+            ▼
+Excel Dashboard
+• KPIs
+• Charts
+• Pivot Tables
+• Customer Insights
+            │
+            ▼
+Business Insights & Recommendations
+            │
+            ▼
+Documentation & GitHub Portfolio
+Project Objectives
+Analyze customer behavior and churn patterns.
+Identify the major factors contributing to customer churn.
+Perform data cleaning and preprocessing using Python.
+Generate business insights using SQL queries.
+Build interactive dashboards and reports using Excel.
+Demonstrate practical skills in Python, SQL, Excel, Git, and GitHub.
