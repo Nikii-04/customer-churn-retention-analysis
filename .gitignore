@@ -111,3 +111,9 @@ Perform data cleaning and preprocessing using Python.
 Generate business insights using SQL queries.
 Build interactive dashboards and reports using Excel.
 Demonstrate practical skills in Python, SQL, Excel, Git, and GitHub.
+
+excel/customer_churn.xlsx
+*.csv
+
+# Power BI
+powerbi/customer_churn_dashboard.pbix
