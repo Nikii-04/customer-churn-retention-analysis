@@ -1,5 +1,29 @@
 # Customer Churn & Retention Analysis
 
+# Dataset
+
+The datasets are not included in this repository because GitHub has a file size limit of 100 MB.
+
+You can download them using the links below.
+
+## Raw Dataset
+
+- **customer_churn_1M.csv**
+- Download: https://drive.google.com/file/d/1fNXoRwI1fNwmlHzym6dT8aSty7-I2p5P/view?usp=sharing
+
+## Cleaned Dataset
+
+- **customer_churn_clean_python.csv**
+- Download: https://drive.google.com/file/d/yyyyyyyy/view?usp=sharing
+
+## Power BI Dashboard
+
+https://drive.google.com/file/d/1EC62qGx5BQWebucE9bC8S1PVK48EhJrC/view?usp=sharing
+
+## Excel work
+
+https://docs.google.com/spreadsheets/d/1oJVGdfeWSn8CdxpU7ZMv-pFBH6eDCzAo/edit?usp=sharing&ouid=111211087307115383838&rtpof=true&sd=true
+
 ## Project Overview
 
 This project analyzes customer churn using Python, MySQL, Excel, and Power BI. The objective is to identify factors affecting customer retention, perform exploratory data analysis, generate business insights, and build interactive dashboards for decision-making.
